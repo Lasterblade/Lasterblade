@@ -1,8 +1,5 @@
 ## 👋 Olá, eu sou Thiago Cavalcanti também conhecido como Lasterblade
 
-[![Website](https://img.shields.io/website?label=webtcs.com.br&style=for-the-badge&url=https%3A%2F%2Fwebtcs.com.br)](https://webtcs.com.br)
-[![Twitter Follow](https://img.shields.io/twitter/follow/webtcs?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/lasterblade)
-
 ### 💼 Sobre mim
 
 - 🔭 Atualmente atuando como **Digital Developer Lead** no time do SBT pela **Noûs**  
