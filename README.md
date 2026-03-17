@@ -2,7 +2,7 @@
 
 ### 💼 Sobre mim
 
-- 🔭 Atualmente atuando como **Digital Developer Lead** no time do SBT pela **Noûs**  
+- 🔭 Atualmente atuando como **Digital Developer Lead** no time do SBT
 - 🧠 Desenvolvendo uma IA baseada em LLM: **[PROJECT A]** *(em progresso)*  
 - 🗺️ Estudando e aplicando soluções com foco em **GIS (Geographic Information Systems)**  
 - ⚙️ Entusiasta de Open Source, escalabilidade e engenharia de software robusta  
