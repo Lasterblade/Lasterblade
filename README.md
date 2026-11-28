@@ -121,8 +121,8 @@ No dia a dia, atuo principalmente com **Next.js, React, TypeScript, Node.js, Fas
 ![Pino](https://img.shields.io/badge/-Pino-687634?logo=pino&logoColor=white&style=flat)
 ![Jest](https://img.shields.io/badge/-Jest-C21325?logo=jest&logoColor=white&style=flat)
 ![k6](https://img.shields.io/badge/-k6-7D64FF?logo=k6&logoColor=white&style=flat)
-[![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)](https://webdriver.io/)
-[![Playwright](https://custom-icon-badges.demolab.com/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/)
+[![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?logo=webdriverio&logoColor=white)](https://webdriver.io/)
+[![Playwright](https://custom-icon-badges.demolab.com/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
 
 ### ⚡ Performance, SEO, analytics e monetização
 
